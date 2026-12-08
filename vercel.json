@@ -1,0 +1,19 @@
+{
+  "framework": null,
+  "installCommand": "npm install",
+  "buildCommand": "node build.js",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/ai.js": { "maxDuration": 60 },
+    "api/media.js": { "maxDuration": 60 },
+    "api/admin.js": { "maxDuration": 30 },
+    "api/kb.js": { "maxDuration": 30 }
+  },
+  "rewrites": [
+    { "source": "/auth/:path*", "destination": "/" },
+    { "source": "/pricing/:path*", "destination": "/" },
+    { "source": "/about/:path*", "destination": "/" },
+    { "source": "/intelligence/:path*", "destination": "/" },
+    { "source": "/blog/:path*", "destination": "/" }
+  ]
+}

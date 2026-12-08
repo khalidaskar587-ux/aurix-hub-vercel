@@ -1,0 +1,12 @@
+{
+  "name": "AURIX — أوريكس",
+  "short_name": "AURIX",
+  "description": "منصة ذكاء اصطناعي عربية قيد التطوير",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07071a",
+  "theme_color": "#07071a",
+  "icons": []
+}

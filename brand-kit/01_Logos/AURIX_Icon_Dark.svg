@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00D4FF"/><stop offset=".55" stop-color="#087CFF"/><stop offset="1" stop-color="#8A5BFF"/></linearGradient><linearGradient id="ring"><stop stop-color="#00D4FF"/><stop offset="1" stop-color="#8A5BFF"/></linearGradient></defs>
+<rect width="1000" height="1000" rx="120" fill="#050816"/>
+<ellipse cx="500" cy="425" rx="300" ry="90" fill="none" stroke="url(#ring)" stroke-width="18" transform="rotate(-18 500 425)"/>
+<path d="M230 650 455 180 Q475 140 500 180 L770 650 645 650 490 370 355 650Z" fill="url(#a)"/>
+<path d="M230 650 455 180 500 300 355 650Z" fill="#00D4FF" opacity=".75"/>
+<path d="M500 300 770 650 645 650Z" fill="#8A5BFF" opacity=".9"/>
+<path d="M420 525 500 385 580 525Z" fill="#050816"/>
+</svg>

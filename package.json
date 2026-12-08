@@ -1,0 +1,20 @@
+{
+  "name": "aurix",
+  "version": "1.0.8",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "test:files:mock": "node scripts/test-files-mock.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0",
+    "@vercel/blob": "^2.8.2"
+  },
+  "overrides": {
+    "zod": "4.6.7",
+    "cross-spawn": "7.1.1"
+  }
+}
